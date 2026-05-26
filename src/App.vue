@@ -7,7 +7,7 @@
     <main class="main-content">
       <!-- Elegant Hero Banner -->
       <section class="hero">
-        <h1 class="hero-title">Café d'Étoile</h1>
+        <h1 class="hero-title">Cafe de Coffe</h1>
         <p class="hero-subtitle">
           Nikmati perpaduan biji kopi arabika pilihan, teh aromatik, dan hidangan manis mewah langsung dari meja Anda.
         </p>
@@ -59,7 +59,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-      <p>&copy; 2026 Café d'Étoile. Dibuat dengan cinta & Vue.js.</p>
+      <p>&copy; 2026 Coffe de Cafe</p>
       <p style="font-size: 0.78rem; opacity: 0.7;">Semua hak cipta dilindungi. Layanan meja digital eksklusif.</p>
     </footer>
 

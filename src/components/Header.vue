@@ -2,7 +2,7 @@
   <header class="header">
     <div class="brand">
       <Coffee class="brand-icon" :size="28" />
-      <span>Café d'Étoile</span>
+      <span>Cafe de Coffe</span>
     </div>
     
     <div class="header-actions">

@@ -112,7 +112,7 @@
         <div v-else-if="step === 3" class="receipt-flow" style="padding-bottom: 1rem;">
           <div class="receipt-wrapper">
             <div class="receipt-header">
-              <span class="receipt-brand">CAFÉ D'ÉTOILE</span>
+              <span class="receipt-brand">CAFE DE COFFE</span>
               <span class="receipt-info">Jl. Lavender No. 42, Bandung</span>
               <span class="receipt-info">Telp: (022) 7654-3210</span>
               <span class="receipt-info" style="margin-top: 0.5rem; font-weight: bold;">
